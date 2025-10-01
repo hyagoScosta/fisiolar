@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fisiolar - Sessões do Funcionário</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1 id="nomeFuncionario"></h1>
+    <a href="index.html" class="btn ghost">← Voltar</a>
+  </header>
+
+  <div class="container">
+    <h2>Adicionar Sessão</h2>
+    <form id="formSessao" onsubmit="event.preventDefault(); adicionarSessao();">
+      <input type="date" id="data" required>
+      <input type="text" id="paciente" placeholder="Nome do Paciente" required>
+      <input type="number" id="numero" placeholder="Nº Sessão" required>
+      <input type="text" id="tipo" placeholder="Tipo de Sessão" required>
+      <input type="number" step="0.01" id="valor" placeholder="Valor (R$)" required>
+      <button type="submit" class="btn">Adicionar</button>
+    </form>
+
+    <h2>Sessões</h2>
+    <div id="listaSessoes"></div>
+    <h3 id="totalGeral"></h3>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
